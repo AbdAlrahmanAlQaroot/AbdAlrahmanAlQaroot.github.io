@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abdalrahmanalqaroot.github.io/sitemap.xml
+Sitemap: https://abdalrahmanalqaroot.github.io/zatca-kotlin/sitemap.xml
+Sitemap: https://abdalrahmanalqaroot.github.io/presidio-gulf/sitemap.xml
+Sitemap: https://abdalrahmanalqaroot.github.io/uae-einvoice/sitemap.xml
+Sitemap: https://abdalrahmanalqaroot.github.io/tafqeet-kotlin/sitemap.xml
+Sitemap: https://abdalrahmanalqaroot.github.io/mcp-inventory/sitemap.xml
+Sitemap: https://abdalrahmanalqaroot.github.io/effectward/sitemap.xml
+Sitemap: https://abdalrahmanalqaroot.github.io/kotlin-claude-agent-sdk/sitemap.xml

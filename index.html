@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abd Alrahman Qaroot: open-source libraries for Gulf e-invoicing, PII and AI agents</title>
+<meta name="description" content="Open-source Kotlin, Go and Python libraries: ZATCA and UAE PINT-AE e-invoicing, Gulf PII recognizers, Arabic amounts in words, MCP tooling and agent guardrails.">
+<link rel="canonical" href="https://abdalrahmanalqaroot.github.io/">
+<meta property="og:title" content="Abd Alrahman Qaroot: open-source projects">
+<meta property="og:url" content="https://abdalrahmanalqaroot.github.io/">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Abd Alrahman Qaroot", "url": "https://abdalrahmanalqaroot.github.io/", "sameAs": ["https://github.com/AbdAlrahmanAlQaroot"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://abdalrahmanalqaroot.github.io/zatca-kotlin/", "name": "zatca-kotlin"}, {"@type": "ListItem", "position": 2, "url": "https://abdalrahmanalqaroot.github.io/presidio-gulf/", "name": "presidio-gulf"}, {"@type": "ListItem", "position": 3, "url": "https://abdalrahmanalqaroot.github.io/uae-einvoice/", "name": "uae-einvoice"}, {"@type": "ListItem", "position": 4, "url": "https://abdalrahmanalqaroot.github.io/tafqeet-kotlin/", "name": "tafqeet-kotlin"}, {"@type": "ListItem", "position": 5, "url": "https://abdalrahmanalqaroot.github.io/mcp-inventory/", "name": "mcp-inventory"}, {"@type": "ListItem", "position": 6, "url": "https://abdalrahmanalqaroot.github.io/effectward/", "name": "effectward"}, {"@type": "ListItem", "position": 7, "url": "https://abdalrahmanalqaroot.github.io/kotlin-claude-agent-sdk/", "name": "kotlin-claude-agent-sdk"}]}</script>
+<style>
+:root{color-scheme:light dark;--fg:#1b1f24;--bg:#fff;--mut:#57606a;--a:#0969da}
+@media (prefers-color-scheme:dark){:root{--fg:#e6edf3;--bg:#0d1117;--mut:#8b949e;--a:#58a6ff}}
+body{font:16px/1.6 system-ui,sans-serif;color:var(--fg);background:var(--bg);max-width:760px;margin:2rem auto;padding:0 1rem}
+a{color:var(--a)} li{margin:0 0 1rem} .lang{color:var(--mut);font-size:.9em} p.mut{color:var(--mut)}
+</style>
+</head>
+<body>
+<h1>Abd Alrahman Qaroot</h1>
+<p>Open-source libraries and tools for Gulf e-invoicing, personal-data protection and AI agents. All are Apache-2.0 on <a href="https://github.com/AbdAlrahmanAlQaroot">GitHub</a>.</p>
+<ul>
+<li><a href="https://abdalrahmanalqaroot.github.io/zatca-kotlin/"><strong>zatca-kotlin</strong></a> <span class="lang">Kotlin</span><br>Unofficial Kotlin/JVM library for ZATCA (Saudi Fatoora) e-invoicing Phase 2: invoice hash, XAdES signing, QR, CSR, Fatoora API client and a Spring Boot starter. Checked against the official ZATCA SDK 3.0.8. <a href="https://github.com/AbdAlrahmanAlQaroot/zatca-kotlin">Source</a></li>
+<li><a href="https://abdalrahmanalqaroot.github.io/presidio-gulf/"><strong>presidio-gulf</strong></a> <span class="lang">Python</span><br>Presidio recognizers for Gulf (GCC) PII: Kuwait civil ID, UAE TRN, Gulf mobile numbers, with Arabic context and Arabic-Indic digits <a href="https://github.com/AbdAlrahmanAlQaroot/presidio-gulf">Source</a></li>
+<li><a href="https://abdalrahmanalqaroot.github.io/uae-einvoice/"><strong>uae-einvoice</strong></a> <span class="lang">Kotlin</span><br>Kotlin/JVM library and CLI to build, validate (UBL 2.1 XSD + official PINT-AE Schematron) and receive UAE PINT-AE e-invoices. Early, unofficial. <a href="https://github.com/AbdAlrahmanAlQaroot/uae-einvoice">Source</a></li>
+<li><a href="https://abdalrahmanalqaroot.github.io/tafqeet-kotlin/"><strong>tafqeet-kotlin</strong></a> <span class="lang">Kotlin</span><br>Kotlin/JVM library that writes numbers and Gulf currency amounts in Arabic words (tafqeet) with correct grammar, incl. 3-decimal currencies. Early. <a href="https://github.com/AbdAlrahmanAlQaroot/tafqeet-kotlin">Source</a></li>
+<li><a href="https://abdalrahmanalqaroot.github.io/mcp-inventory/"><strong>mcp-inventory</strong></a> <span class="lang">Go</span><br>Go CLI that inventories MCP server configs across AI clients offline and flags config hygiene issues, with text, JSON and SARIF output. Early. <a href="https://github.com/AbdAlrahmanAlQaroot/mcp-inventory">Source</a></li>
+<li><a href="https://abdalrahmanalqaroot.github.io/effectward/"><strong>effectward</strong></a> <span class="lang">Go</span><br>Deterministic side-effect guard for agent tool calls: allow/deny/require_approval policy, idempotency keys, pause on unknown outcomes, audit log. Go sidecar, MCP proxy, Koog adapter. Early. <a href="https://github.com/AbdAlrahmanAlQaroot/effectward">Source</a></li>
+<li><a href="https://abdalrahmanalqaroot.github.io/kotlin-claude-agent-sdk/"><strong>kotlin-claude-agent-sdk</strong></a> <span class="lang">Kotlin</span><br>Unofficial Kotlin client for the Claude Code CLI: coroutines and Flow, typed messages, permission callbacks, hooks, in-process MCP tools and a Spring Boot starter. Early. <a href="https://github.com/AbdAlrahmanAlQaroot/kotlin-claude-agent-sdk">Source</a></li>
+</ul>
+<p class="mut" lang="ar" dir="rtl">مكتبات مفتوحة المصدر للفوترة الإلكترونية في السعودية والإمارات، وحماية البيانات الشخصية، وتفقيط المبالغ بالعربية.</p>
+</body>
+</html>
